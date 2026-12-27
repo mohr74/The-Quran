@@ -3,363 +3,157 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="لمحة مبسطة عن القرآن الكريم وحقائق أساسية وروابط موثوقة للقراءة والتفسير."
-    />
-    <meta name="theme-color" content="#174f3a" />
-    <title>القرآن الكريم — بين أيدينا</title>
+    <meta name="description" content="قراءة القرآن الكريم والتدبر والتفسير من مصادر موثوقة." />
+    <meta name="theme-color" content="#0b1712" />
+    <title>القرآن الكريم</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="hero" id="top">
-      <nav class="nav container" aria-label="التنقل الرئيسي">
-        <a class="brand" href="#top" aria-label="العودة إلى بداية الصفحة">
-          <img src="imge2.jpg" alt="" width="52" height="52" />
+      <nav class="nav shell" aria-label="التنقل الرئيسي">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">ق</span>
           <span data-i18n="brand">القرآن الكريم</span>
         </a>
-        <div class="nav-controls">
-          <div class="language-switch" aria-label="اختيار اللغة">
-            <button type="button" class="language-button active" data-lang="ar" aria-pressed="true">عربي</button>
-            <button type="button" class="language-button" data-lang="en" aria-pressed="false">EN</button>
+
+        <div class="nav-actions">
+          <div class="segmented" aria-label="اختيار اللغة">
+            <button type="button" class="segment active" data-lang="ar" aria-pressed="true">ع</button>
+            <button type="button" class="segment" data-lang="en" aria-pressed="false">EN</button>
           </div>
-          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="تغيير المظهر">
+          <button type="button" class="theme-button" id="theme-toggle" aria-pressed="true">
             <span class="theme-icon" aria-hidden="true">☾</span>
-            <span class="theme-label" data-i18n="darkMode">داكن</span>
           </button>
         </div>
       </nav>
 
-      <div class="hero-inner container">
-        <div class="hero-copy">
-          <p class="eyebrow" data-i18n="eyebrow">هدى ونور وشفاء</p>
-          <h1 data-i18n="heroTitle">دَعْهُ بين يديك، وابدأ رحلتك معه</h1>
-          <p class="hero-lead" data-i18n="heroLead">
-            تعرّف على جوهر كتاب الله، وتدبّر آياته، واختر طريقك إلى القراءة والتفسير
-            من مصادر موثوقة.
+      <div class="hero-grid shell">
+        <div class="hero-content">
+          <p class="kicker" data-i18n="kicker">هدى ونور وشفاء</p>
+          <h1 data-i18n="title">قُلْ هُوَ اللهُ أَحَدٌ</h1>
+          <p class="hero-lead" data-i18n="lead">
+            استمع واقرأ وتدبر، بخط عربي هادئ وتجربة صافية تجمعك بآيات كتاب الله.
           </p>
-          <div class="hero-actions">
-            <a
-              class="button button-primary"
-              href="https://quran.com/ar"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span data-i18n="startReading">ابدأ القراءة</span>
-              <span aria-hidden="true">←</span>
+          <div class="actions">
+            <a class="button primary" href="https://quran.com/ar" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="read">ابدأ القراءة</span>
+              <span aria-hidden="true" class="arrow">←</span>
             </a>
-            <a class="button button-ghost" href="#about" data-i18n="learnAbout">تعرف على القرآن</a>
+            <a class="button secondary" href="#sources" data-i18n="sources">المصادر</a>
           </div>
         </div>
 
-        <blockquote class="verse" cite="https://quran.com/ar/14/40">
-          <span class="verse-mark" aria-hidden="true">﴿</span>
-          <p>رَّبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي</p>
-          <footer>سورة إبراهيم — الآية ٤٠</footer>
-        </blockquote>
+        <aside class="quran-card" aria-label="آية مختارة">
+          <span class="ornament" aria-hidden="true">✦</span>
+          <p data-i18n="verse">
+            وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ<br />
+            وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ
+          </p>
+          <span class="surah" data-i18n="verseRef">سورة الكافرون • الآيات ٤-٥</span>
+        </aside>
       </div>
     </header>
 
     <main>
-      <section class="feature-strip" aria-label="حقائق سريعة">
-        <div class="container facts">
-          <div class="fact">
-            <strong>١١٤</strong>
-            <span data-i18n="surahs">سورة</span>
-          </div>
-          <div class="fact">
-            <strong>٢٣</strong>
-            <span data-i18n="years">عامًا من الوحي</span>
-          </div>
-          <div class="fact">
-            <strong>العربية</strong>
-            <span data-i18n="language">لغة الوحي</span>
-          </div>
+      <section class="stats" aria-label="حقائق سريعة">
+        <div class="stats-grid shell">
+          <div><strong>١١٤</strong><span data-i18n="chapters">سورة</span></div>
+          <div><strong>٢٣</strong><span data-i18n="years">عامًا من الوحي</span></div>
+          <div><strong>٣٠</strong><span data-i18n="parts">جزءًا</span></div>
         </div>
       </section>
 
-      <section class="section container" id="about">
-        <div class="section-heading">
-          <p class="eyebrow dark" data-i18n="aboutEyebrow">عن كتاب الله</p>
-          <h2 data-i18n="aboutTitle">نورٌ يتجدّد مع كل قراءة</h2>
+      <section class="section shell" id="about">
+        <div class="section-title">
+          <p data-i18n="aboutKicker">عن الكتاب العظيم</p>
+          <h2 data-i18n="aboutTitle">اقرأه بعقل هادئ وقلب مفتوح</h2>
         </div>
 
         <div class="about-grid">
           <article class="about-copy">
-            <p class="drop-cap" data-i18n="aboutCopy1">
-              القرآن الكريم هو كلام الله المنزل على النبي محمد ﷺ، باللغة العربية،
-              وهو المصدر الأساسي للتشريع والإيمان في الإسلام. نُزِلَت آياته على
-              مراحلٍ خلال نحو ثلاثة وعشرين عامًا، ثم جُمِعَت وصُحِّفَت في مصحف واحد.
+            <p data-i18n="about1">
+              القرآن كلام الله المنزل على النبي محمد صلى الله عليه وسلم، وهو المصدر الأول
+              للعقيدة والتشريع والهداية في الإسلام.
             </p>
-            <p data-i18n="aboutCopy2">
-              هو قرآنٌ في ألفاظه ومعانيه، تلاوةٌ وحكمًا، يجمع البيان والإعجاز،
-              ويخاطب العقل والقلب معًا بالهداية والتوجيه والأمل.
+            <p data-i18n="about2">
+              نزلت آياته على مراحل خلال نحو 23 عامًا، وأجمع المسلمون
+              على حفظه وقراءته وتدبر معانيه على مر العصور.
             </p>
-
-            <dl class="details">
-              <div>
-                <dt data-i18n="countLabel">العدد</dt>
-                <dd data-i18n="countValue">١١٤ سورة</dd>
-              </div>
-              <div>
-                <dt data-i18n="contentsLabel">المكوّنات</dt>
-                <dd data-i18n="contentsValue">آيات وأحكام وقصص وأمثال</dd>
-              </div>
-              <div>
-                <dt data-i18n="purposeLabel">الغاية</dt>
-                <dd data-i18n="purposeValue">تدبّر وتعليم وهداية</dd>
-              </div>
-            </dl>
           </article>
 
-          <aside class="blessing-card" aria-label="آيات في وصف القرآن">
-            <p class="card-kicker">وصفه الله تعالى بالمبارك</p>
-            <p>
-              «كِتَابٌ أَنزَلْنَاهُ إِلَيْكَ مُبَارَكٌ لِيَدَّبَّرُوا آيَاتِهِ
-              وَلِيَتَذَكَّرَ أُولُو الْأَلْبَابِ»
-            </p>
-            <span>سورة ص — الآية ٢٩</span>
-          </aside>
-        </div>
-      </section>
-
-      <section class="journey-section">
-        <div class="section container">
-          <div class="section-heading">
-            <p class="eyebrow dark" data-i18n="journeyEyebrow">ابدأ بسهولة</p>
-            <h2 data-i18n="journeyTitle">من أين تبدأ؟</h2>
-          </div>
-
-          <div class="journey-grid">
-            <article class="journey-card">
-              <span class="step">٠١</span>
-              <h3 data-i18n="step1Title">اقرأ بتدبّر</h3>
-              <p data-i18n="step1Copy">اختر آية أو سورة، واقرأها بخشوع وبصورة متصلة لمعانيها.</p>
-              <a href="https://quran.com/ar" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="openMushaf">افتح المصحف</span> <span aria-hidden="true">←</span>
-              </a>
-            </article>
-
-            <article class="journey-card">
-              <span class="step">٠٢</span>
-              <h3 data-i18n="step2Title">افهم المعنى</h3>
-              <p data-i18n="step2Copy">ارجع إلى التفسير الموثوق وابحث عن السياق قبل استخلاص المعنى.</p>
-              <a
-                href="https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya1.html"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span data-i18n="tafseerLink">تفسير ابن كثير</span> <span aria-hidden="true">←</span>
-              </a>
-            </article>
-
-            <article class="journey-card">
-              <span class="step">٠٣</span>
-              <h3 data-i18n="step3Title">طوّر مسيرتك</h3>
-              <p data-i18n="step3Copy">اجعل للقرآن وردًا يوميًا؛ قليلٌ دائمٌ خيرٌ من كثيرٍ منقطع.</p>
-              <a href="#resources">
-                <span data-i18n="moreSources">المزيد من المصادر</span> <span aria-hidden="true">←</span>
-              </a>
-            </article>
+          <div class="about-note">
+            <span data-i18n="noteLabel">آية افتتاحية</span>
+            <blockquote>
+              <p data-i18n="openingVerse">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+              <small data-i18n="openingRef">فاتحة الكتاب</small>
+            </blockquote>
           </div>
         </div>
       </section>
 
-      <section class="section container resources" id="resources">
-        <div class="section-heading">
-          <p class="eyebrow dark" data-i18n="resourcesEyebrow">روابط مفيدة</p>
-          <h2 data-i18n="resourcesTitle">مصادر موثوقة للمراجعة</h2>
+      <section class="paths">
+        <div class="section shell">
+          <div class="section-title">
+            <p data-i18n="pathKicker">اختر طريقك</p>
+            <h2 data-i18n="pathTitle">ابدأ بخطوة واحدة</h2>
+          </div>
+
+          <div class="path-grid">
+            <a class="path-card" href="https://quran.com/ar" target="_blank" rel="noopener noreferrer">
+              <span class="path-number">١</span>
+              <h3 data-i18n="path1Title">اقرأ الآيات</h3>
+              <p data-i18n="path1Copy">سور وترجمات وصوتيات بواجهة واضحة.</p>
+              <span class="path-link" data-i18n="path1Link">فتح المصحف ←</span>
+            </a>
+            <a class="path-card" href="https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya1.html" target="_blank" rel="noopener noreferrer">
+              <span class="path-number">٢</span>
+              <h3 data-i18n="path2Title">افهم المعنى</h3>
+              <p data-i18n="path2Copy">راجع التفسير والسياق قبل استخلاص المعنى.</p>
+              <span class="path-link" data-i18n="path2Link">تفسير ابن كثير ←</span>
+            </a>
+            <a class="path-card" href="#sources">
+              <span class="path-number">٣</span>
+              <h3 data-i18n="path3Title">ابحث بعمق</h3>
+              <p data-i18n="path3Copy">اختر المصدر المناسب للسؤال الذي تطرحه.</p>
+              <span class="path-link" data-i18n="path3Link">كل المصادر ←</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="sources">
+        <div class="section-title inline">
+          <div>
+            <p data-i18n="sourcesKicker">مراجع موثوقة</p>
+            <h2 data-i18n="sourcesTitle">أدوات للقراءة والتعلم</h2>
+          </div>
         </div>
 
-        <div class="resource-list">
-          <a
-            href="https://quran.com/ar"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span>
-              <small data-i18n="quranMeta">قراءة واستماع وتفسير</small>
-              Quran.com
-            </span>
+        <div class="source-list">
+          <a href="https://quran.com/ar" target="_blank" rel="noopener noreferrer">
+            <span><small data-i18n="source1Meta">قراءة وصوت وتفسير</small><strong>Quran.com</strong></span>
             <b aria-hidden="true">↗</b>
           </a>
-          <a
-            href="https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya1.html"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span>
-              <small data-i18n="tafseerMeta">تفسير ابن كثير</small>
-              <span data-i18n="ksuName">جامعة الملك سعود</span>
-            </span>
+          <a href="https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya1.html" target="_blank" rel="noopener noreferrer">
+            <span><small data-i18n="source2Meta">تفسير ابن كثير</small><strong data-i18n="source2Name">جامعة الملك سعود</strong></span>
             <b aria-hidden="true">↗</b>
           </a>
-          <a
-            href="https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span>
-              <small data-i18n="wikiMeta">معلومات تاريخية عامة</small>
-              <span data-i18n="wikiName">ويكيبيديا العربية</span>
-            </span>
+          <a href="https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86" target="_blank" rel="noopener noreferrer">
+            <span><small data-i18n="source3Meta">معلومات عامة</small><strong data-i18n="source3Name">ويكيبيديا العربية</strong></span>
             <b aria-hidden="true">↗</b>
           </a>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="container footer-inner">
-        <div>
-          <strong data-i18n="footerBrand">القرآن الكريم</strong>
-          <p data-i18n="footerCopy">صفحة تعريفية مبسطة، تُراجع دائمًا بالمصادر المرفقة.</p>
-        </div>
-        <a href="#top" data-i18n="backTop">العودة إلى الأعلى ↑</a>
+    <footer>
+      <div class="footer-grid shell">
+        <strong data-i18n="footerBrand">القرآن الكريم</strong>
+        <a href="#top" data-i18n="backTop">العودة للأعلى ↑</a>
       </div>
     </footer>
-    <script>
-      const translations = {
-        ar: {
-          brand: "القرآن الكريم",
-          darkMode: "داكن",
-          lightMode: "مضيء",
-          eyebrow: "هدى ونور وشفاء",
-          heroTitle: "دَعْهُ بين يديك، وابدأ رحلتك معه",
-          heroLead: "تعرّف على جوهر كتاب الله، وتدبّر آياته، واختر طريقك إلى القراءة والتفسير من مصادر موثوقة.",
-          startReading: "ابدأ القراءة",
-          learnAbout: "تعرف على القرآن",
-          surahs: "سورة",
-          years: "عامًا من الوحي",
-          language: "لغة الوحي",
-          aboutEyebrow: "عن كتاب الله",
-          aboutTitle: "نورٌ يتجدّد مع كل قراءة",
-          aboutCopy1: "القرآن الكريم هو كلام الله المنزل على النبي محمد ﷺ، باللغة العربية، وهو المصدر الأساسي للتشريع والإيمان في الإسلام. نُزِلَت آياته على مراحلٍ خلال نحو ثلاثة وعشرين عامًا، ثم جُمِعَت وصُحِّفَت في مصحف واحد.",
-          aboutCopy2: "هو قرآنٌ في ألفاظه ومعانيه، تلاوةٌ وحكمًا، يجمع البيان والإعجاز، ويخاطب العقل والقلب معًا بالهداية والتوجيه والأمل.",
-          countLabel: "العدد",
-          countValue: "١١٤ سورة",
-          contentsLabel: "المكوّنات",
-          contentsValue: "آيات وأحكام وقصص وأمثال",
-          purposeLabel: "الغاية",
-          purposeValue: "تدبّر وتعليم وهداية",
-          journeyEyebrow: "ابدأ بسهولة",
-          journeyTitle: "من أين تبدأ؟",
-          step1Title: "اقرأ بتدبّر",
-          step1Copy: "اختر آية أو سورة، واقرأها بخشوع وبصورة متصلة لمعانيها.",
-          openMushaf: "افتح المصحف",
-          step2Title: "افهم المعنى",
-          step2Copy: "ارجع إلى التفسير الموثوق وابحث عن السياق قبل استخلاص المعنى.",
-          tafseerLink: "تفسير ابن كثير",
-          step3Title: "طوّر مسيرتك",
-          step3Copy: "اجعل للقرآن وردًا يوميًا؛ قليلٌ دائمٌ خيرٌ من كثيرٍ منقطع.",
-          moreSources: "المزيد من المصادر",
-          resourcesEyebrow: "روابط مفيدة",
-          resourcesTitle: "مصادر موثوقة للمراجعة",
-          quranMeta: "قراءة واستماع وتفسير",
-          tafseerMeta: "تفسير ابن كثير",
-          ksuName: "جامعة الملك سعود",
-          wikiMeta: "معلومات تاريخية عامة",
-          wikiName: "ويكيبيديا العربية",
-          footerBrand: "القرآن الكريم",
-          footerCopy: "صفحة تعريفية مبسطة، تُراجع دائمًا بالمصادر المرفقة.",
-          backTop: "العودة إلى الأعلى ↑"
-        },
-        en: {
-          brand: "The Noble Quran",
-          darkMode: "Dark",
-          lightMode: "Light",
-          eyebrow: "Guidance, light, and healing",
-          heroTitle: "Keep it close, and begin the journey",
-          heroLead: "Discover the essence of the Quran, reflect on its verses, and find trusted paths to reading and interpretation.",
-          startReading: "Start reading",
-          learnAbout: "About the Quran",
-          surahs: "chapters",
-          years: "years of revelation",
-          language: "the revealed language",
-          aboutEyebrow: "About the Book",
-          aboutTitle: "Light renewed with every reading",
-          aboutCopy1: "The Noble Quran is the word of God revealed to Prophet Muhammad ﷺ in Arabic. It is the primary source of guidance and belief in Islam. Its verses were revealed gradually over approximately 23 years, then collected and compiled into one manuscript.",
-          aboutCopy2: "In its words and meanings, the Quran combines recitation and divine wisdom, bringing together eloquence and inimitability while guiding both mind and heart.",
-          countLabel: "Number",
-          countValue: "114 chapters",
-          contentsLabel: "Includes",
-          contentsValue: "Verses, laws, stories, and examples",
-          purposeLabel: "Purpose",
-          purposeValue: "Reflection, learning, and guidance",
-          journeyEyebrow: "Start simply",
-          journeyTitle: "Where should you begin?",
-          step1Title: "Read with reflection",
-          step1Copy: "Choose a verse or chapter and read it attentively in connection with its meaning.",
-          openMushaf: "Open the Quran",
-          step2Title: "Understand the meaning",
-          step2Copy: "Consult trusted interpretation and examine the context before drawing conclusions.",
-          tafseerLink: "Ibn Kathir tafsir",
-          step3Title: "Build a daily habit",
-          step3Copy: "Set aside a regular time for the Quran; consistency matters more than a short burst.",
-          moreSources: "More resources",
-          resourcesEyebrow: "Useful links",
-          resourcesTitle: "Trusted sources",
-          quranMeta: "Reading, listening, and tafsir",
-          tafseerMeta: "Tafsir of Ibn Kathir",
-          ksuName: "King Saud University",
-          wikiMeta: "General historical information",
-          wikiName: "Arabic Wikipedia",
-          footerBrand: "The Noble Quran",
-          footerCopy: "A concise introduction; please consult the sources listed above.",
-          backTop: "Back to top ↑"
-        }
-      };
 
-      const root = document.documentElement;
-      const themeToggle = document.getElementById("theme-toggle");
-      const languageButtons = document.querySelectorAll("[data-lang]");
-      const themeLabel = themeToggle.querySelector(".theme-label");
-      const themeIcon = themeToggle.querySelector(".theme-icon");
-
-      function applyLanguage(language) {
-        const dictionary = translations[language];
-        root.lang = language;
-        root.dir = language === "ar" ? "rtl" : "ltr";
-        document.title = language === "ar" ? "القرآن الكريم — بين أيدينا" : "The Noble Quran";
-        document.querySelectorAll("[data-i18n]").forEach((element) => {
-          const key = element.dataset.i18n;
-          if (dictionary[key]) element.textContent = dictionary[key];
-        });
-        document.querySelectorAll("[data-lang]").forEach((button) => {
-          const active = button.dataset.lang === language;
-          button.classList.toggle("active", active);
-          button.setAttribute("aria-pressed", String(active));
-        });
-        applyTheme(root.dataset.theme);
-        localStorage.setItem("quran-language", language);
-      }
-
-      function applyTheme(theme) {
-        root.dataset.theme = theme;
-        const language = root.lang === "en" ? "en" : "ar";
-        const isDark = theme === "dark";
-        themeIcon.textContent = isDark ? "☾" : "☀";
-        themeLabel.textContent = isDark ? translations[language].darkMode : translations[language].lightMode;
-        themeToggle.setAttribute("aria-label", isDark
-          ? (language === "ar" ? "التبديل إلى المظهر المضيء" : "Switch to light mode")
-          : (language === "ar" ? "التبديل إلى المظهر الداكن" : "Switch to dark mode"));
-        themeToggle.setAttribute("aria-pressed", String(isDark));
-        localStorage.setItem("quran-theme", theme);
-      }
-
-      languageButtons.forEach((button) => {
-        button.addEventListener("click", () => applyLanguage(button.dataset.lang));
-      });
-
-      themeToggle.addEventListener("click", () => {
-        applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
-      });
-
-      const savedTheme = localStorage.getItem("quran-theme") || "dark";
-      const savedLanguage = localStorage.getItem("quran-language") || "ar";
-      applyTheme(savedTheme);
-      applyLanguage(savedLanguage);
-    </script>
+    <script src="app.js"></script>
   </body>
 </html>
